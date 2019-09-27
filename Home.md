@@ -2,6 +2,9 @@ Prerequire : php, poo, uml
 Minimum config : 7.^
 IDE: netbeans
 
+# what is devups
+devups is a php framework created by spacekola, to solve it's problem of building base version of complex project, base on the UML analysis, especially class diagram. In sommary it takes a file call datacore who's the representation of a class diagram, to generate a base administration of software.
+
 # devups structure
 
 devups has 2 levels of modularity
@@ -24,6 +27,6 @@ And that’s where coming the utility of the data core. Because it is normalized
 In conclusion data core conserve the model of either entity, module or component for the developer to rebuild or share a part of his project at any moment without interfere with the progression of his project or even better, rapidly progress with the other without think of integration.
 
 All those promises are fulfilled by this command:
--	php devups core:g:component component_name
--	php devups core:g:module component_name/module_name
--	php devups core:g:crud component_name/module_name/entity_name
+`-	php devups core:g:component component_name`
+`-	php devups core:g:module component_name/module_name`
+`-	php devups core:g:crud component_name/module_name/entity_name`
